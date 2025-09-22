@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <style>* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.sidebar {
+    width: 250px;
+    background: #333;
+    color: #fff;
+    padding: 10px;
+}
+
+.main {
+    flex: 1;
+    max-width: 800px;
+    padding: 10px;
+}
+
+.right {
+    width: 250px;
+    background: #eee;
+    padding: 10px;
+    gap: 10px;
+}
+
+h1 {
+    font-size: 20px;
+}
+
+p {
+    font-size: 20px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.cards img {
+    max-width: 200px;
+    width: 100%;
+    height: 400px;
+}
+
+button {
+    width: 200px;
+    padding: 5px;
+}
+
+button:hover {
+    background: #232222;
+}
+
+#menu {
+    display: none;
+    
+} 
+
+label {
+    display: none;
+}
+
+/* Tablet */
+@media(max-width:1199px) and (min-width:768px) {
+    .container {
+        flex-direction: column;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .sidebar {
+        width: 100%;
+        height: 100px;
+    }
+
+    .right {
+        display: none;
+    }
+
+    h1 {
+        font-size: 16px;
+    }
+
+    p {
+        font-size: 12px;
+    }
+
+    .cards {
+        grid-template-columns: repeat(5, 1fr);
+    }
+}
+
+.right{
+    background-color: #333;
+    color: white;
+}
+
+/* mobile */
+@media(max-width :768px){
+    .main{
+        width: 100%;
+
+    }
+    .img{
+        max-width: 200px;
+    }
+    button{
+        width:100%;
+    }
+    .cards{
+        display: grid;
+        grid-template-rows: 1fr;
+    }
+    h1{
+        font-size: 14px;
+    }
+    p{
+        font-size: 10px;
+    }
+
+}
+</style>
+</head>
+<body>
+<label for="menu"> Menu</label>
+<input type="checkbox" id="menu">
+<div class="container">
+  <div class="sidebar">Sidebar</div>
+  <div class="main">
+    <h1>Dashboard</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Non quidem dolores blanditiis ipsam iusto nisi quibusdam ab neque numquam, delectus odit. Optio eius consequatur eum quidem officiis voluptates! Qui, fugiat.</p>
+    
+    <div class="cards">
+      <div><img src="car.jpeg"><button>Click</button></div>
+      <div><img src="car.jpeg"><button>Click</button></div>
+      <div><img src="car.jpeg"><button>Click</button></div>
+      <div><img src="car.jpeg"><button>Click</button></div>
+    </div>
+
+  </div>
+  <div class="right">Right Panel</div>
+</div>
+</body>
+</html>
